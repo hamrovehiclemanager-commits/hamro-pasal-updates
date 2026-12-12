@@ -1,11 +1,11 @@
 {
-  "manager": "1.0.35",
-  "admin": "1.0.10",
-  "desktop": "1.0.19",
-  "desktop_admin": "1.0.13",
-  "manager_url": "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalManager.apk",
-  "admin_url": "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalAdmin.apk",
-  "desktop_url": "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalManager-Setup.exe",
-  "desktop_admin_url": "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalAdmin-Setup.exe",
-  "updated": "2026-12-12T00:00:00Z"
+    "manager":  "1.0.36",
+    "admin":  "1.0.10",
+    "desktop":  "1.0.19",
+    "desktop_admin":  "1.0.13",
+    "manager_url":  "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalManager.apk",
+    "admin_url":  "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalAdmin.apk",
+    "desktop_url":  "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalManager-Setup.exe",
+    "desktop_admin_url":  "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalAdmin-Setup.exe",
+    "updated":  "2026-12-12T00:00:00Z"
 }
