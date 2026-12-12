@@ -1,7 +1,7 @@
 ﻿{
-    "manager":  "1.0.40",
+    "manager":  "1.0.41",
     "admin":  "1.0.10",
-    "desktop":  "1.0.22",
+    "desktop":  "1.0.23",
     "desktop_admin":  "1.0.14",
     "manager_url":  "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalManager.apk",
     "admin_url":  "https://github.com/hamrovehiclemanager-commits/hamro-pasal-updates/releases/latest/download/HamroPasalAdmin.apk",
